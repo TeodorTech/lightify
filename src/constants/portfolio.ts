@@ -266,6 +266,15 @@ export const portfolioItems: PortfolioItem[] = [
     category: "casă",
     imageUrl: "/images/neon-lips.webp",
   },
+  {
+    id: 19,
+    slug: "neon-garden-of-teilor",
+    title: "Neon Garden of Teilor",
+    description:
+      "Semn neon în alb cald realizat pentru Teilor, unul dintre cele mai cunoscute branduri românești de bijuterii — litere conturate elegant, pe suport acrilic transparent suspendat.",
+    category: "afaceri",
+    imageUrl: "/images/teilor.webp",
+  },
 ];
 
 export const getItemBySlug = (slug: string): PortfolioItem | undefined =>
