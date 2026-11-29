@@ -28,7 +28,7 @@ Orice cuvânt, nume, citat sau mesaj transformat în semn neon luminos. Clientul
 ### 2. Logo-uri neon pentru afaceri
 Transformarea unui logo sau a unui brand în semn neon 2D sau 3D. Potrivit pentru vitrine, recepții, pereți interiori, baruri, restaurante, cafenele, saloane, studiouri foto.
 
-**Exemple realizate:** logo Jidvei (brand de vinuri), Garden of Teilor (brand de bijuterii), Balcan HR, Torerro Club, Manele Mentolate, On Air studio.
+**Exemple realizate:** logo Jidvei (brand de vinuri), Garden of Teilor (brand de bijuterii), Balcan HR, Torerro Club, Manele Mentolate.
 
 ### 3. Neon pentru evenimente
 Decoruri luminoase personalizate pentru nunți, petreceri de majorat (18 ani), aniversări, botezuri, team building-uri și alte evenimente speciale. Rămân ale clientului și pot fi refolosite ulterior ca decor.
@@ -103,8 +103,6 @@ Toți factorii care influențează prețul final:
 - **Neon Balcan HR** (afaceri) — Semn neon pentru spațiu de birouri
 - **Neon Torerro** (afaceri/club) — Design vibrant pentru club/local
 - **Neon Manele Mentolate** (afaceri) — Logo neon pentru brand de entertainment
-- **Neon On Air** (afaceri/studio) — Semn profesional pentru studio de streaming sau înregistrări
-- **Neon Buna Dimineata** (afaceri/cafenea) — Design prietenos pentru cafenele sau restaurante
 - **Neon Maria 18** (eveniment) — Semn personalizat pentru petrecere de majorat
 - **Neon Plush Birthday Party** (eveniment) — Decor festiv pentru aniversare
 - **Neon Majorat Celebration** (eveniment) — Semn special pentru petrecere de 18 ani
@@ -112,6 +110,8 @@ Toți factorii care influențează prețul final:
 - **Neon Thunder Strike** (casă) — Decor electrizant pentru cameră modernă
 - **Neon Cloudy Sky** (casă) — Design relaxant pentru spații rezidențiale
 - **Neon Toate Diamantele** (casă) — Personalizare spațiu personal
+- **Neon On Air** (casă) — Semn pentru studio sau setup de streaming acasă
+- **Neon Buna Dimineata** (casă) — Salut luminos pentru bucătării moderne
 
 Galerie completă: https://lightify.ro/portofoliu-semne-neon
 
@@ -171,9 +171,6 @@ Fiecare proiect Lightify are o pagină dedicată cu descriere detaliată, imagin
 - **Neon Balcan HR:** https://lightify.ro/neon-personalizat/neon-balcan-hr
 - **Neon Torerro:** https://lightify.ro/neon-personalizat/neon-torerro
 - **Neon Manele Mentolate:** https://lightify.ro/neon-personalizat/neon-manele-mentolate
-- **Neon Scandal:** https://lightify.ro/neon-personalizat/neon-scandal
-- **Neon Buna Dimineața:** https://lightify.ro/neon-personalizat/neon-buna-dimineata
-- **Neon On Air:** https://lightify.ro/neon-personalizat/neon-on-air
 - **Neon Pull Up:** https://lightify.ro/neon-personalizat/neon-pull-up
 - **Neon Pizza Al Taglio:** https://lightify.ro/neon-personalizat/neon-pizza-al-taglio
 - **Neon Garden of Teilor:** https://lightify.ro/neon-personalizat/neon-garden-of-teilor
@@ -182,6 +179,7 @@ Fiecare proiect Lightify are o pagină dedicată cu descriere detaliată, imagin
 - **Neon Hai La Majorat:** https://lightify.ro/neon-personalizat/neon-hai-la-majorat
 - **Neon Maria 18 Birthday Party:** https://lightify.ro/neon-personalizat/neon-maria-18-birthday
 - **Neon Plush Birthday Party:** https://lightify.ro/neon-personalizat/neon-plush-birthday
+- **Neon Scandal:** https://lightify.ro/neon-personalizat/neon-scandal
 
 ### Casă
 - **Neon Decorative Angels & Demons:** https://lightify.ro/neon-personalizat/neon-angels-and-demons
@@ -190,3 +188,5 @@ Fiecare proiect Lightify are o pagină dedicată cu descriere detaliată, imagin
 - **Neon Cloudy Sky:** https://lightify.ro/neon-personalizat/neon-cloudy-sky
 - **Neon Love People:** https://lightify.ro/neon-personalizat/neon-love-people
 - **Neon Lips:** https://lightify.ro/neon-personalizat/neon-lips
+- **Neon Buna Dimineața:** https://lightify.ro/neon-personalizat/neon-buna-dimineata
+- **Neon On Air:** https://lightify.ro/neon-personalizat/neon-on-air

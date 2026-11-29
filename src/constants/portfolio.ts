@@ -122,6 +122,15 @@ export const portfolioItems: PortfolioItem[] = [
     imageUrl: "/images/majoratWide.webp",
   },
   {
+    id: 19,
+    slug: "neon-garden-of-teilor",
+    title: "Neon Garden of Teilor",
+    description:
+      "Semn neon în alb cald realizat pentru Teilor, unul dintre cele mai cunoscute branduri românești de bijuterii — litere conturate elegant, pe suport acrilic transparent suspendat.",
+    category: "afaceri",
+    imageUrl: "/images/teilor.webp",
+  },
+  {
     id: 13,
     slug: "neon-torerro",
     title: "Neon Torerro",
@@ -198,8 +207,8 @@ export const portfolioItems: PortfolioItem[] = [
     slug: "neon-scandal",
     title: "Neon Scandal",
     description:
-      "Îndrăzneț și provocator, acest semn neon este creat special pentru spații care vor să iasă în evidență prin atitudine.",
-    category: "afaceri",
+      "Îndrăzneț și provocator, acest semn neon este creat special pentru petreceri și evenimente care vor să iasă în evidență prin atitudine.",
+    category: "eveniment",
     imageUrl: "/images/scandal.webp",
   },
   {
@@ -216,8 +225,8 @@ export const portfolioItems: PortfolioItem[] = [
     slug: "neon-buna-dimineata",
     title: "Neon Buna Dimineața",
     description:
-      "Adu un zâmbet pe buzele oricui cu un salut luminos și primitor, perfect pentru cafenele sau bucătării moderne.",
-    category: "afaceri",
+      "Adu un zâmbet pe buzele oricui cu un salut luminos și primitor, perfect pentru bucătării moderne sau colțul de cafea de acasă.",
+    category: "casă",
     imageUrl: "/images/buna.webp",
   },
   {
@@ -226,7 +235,7 @@ export const portfolioItems: PortfolioItem[] = [
     title: "Neon On Air",
     description:
       "Ideal pentru studiouri, vloggeri sau pasionați de broadcasting, acest semn adaugă un aer profesional oricărui setup de streaming.",
-    category: "afaceri",
+    category: "casă",
     imageUrl: "/images/on-air.webp",
   },
   {
@@ -265,15 +274,6 @@ export const portfolioItems: PortfolioItem[] = [
       "Buze roșii cu o țigară în alb rece — un neon decorativ cu atitudine, perfect pentru dormitor, living sau un colț de bar acasă.",
     category: "casă",
     imageUrl: "/images/neon-lips.webp",
-  },
-  {
-    id: 19,
-    slug: "neon-garden-of-teilor",
-    title: "Neon Garden of Teilor",
-    description:
-      "Semn neon în alb cald realizat pentru Teilor, unul dintre cele mai cunoscute branduri românești de bijuterii — litere conturate elegant, pe suport acrilic transparent suspendat.",
-    category: "afaceri",
-    imageUrl: "/images/teilor.webp",
   },
 ];
 
